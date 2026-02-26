@@ -44,6 +44,9 @@
         From-scratch pastries, locally sourced brunch, and craft coffee &mdash;
         served with warmth on South Lamar since day one.
       </p>
+        <div class="hero-image-placeholder animate-on-scroll">
+          <img src = "images_hirewheel/cafe_pic.jpg" alt="Photo of Sunrise Cafe interior with pastries and coffee on display" />
+        </div>
       <div class="hero-actions animate-on-scroll">
         <a href="#menu" class="btn btn-primary">View Our Menu</a>
         <a href="#hours-location" class="btn btn-outline">Plan Your Visit</a>
@@ -71,9 +74,6 @@
           </div>
         </div>
       </div>
-    </div>
-    <div class="hero-image-placeholder animate-on-scroll">
-      <img src = "images_hirewheel/cafe_pic.jpg" alt="Photo of Sunrise Cafe interior with pastries and coffee on display" />
     </div>
     <div class="hero-scroll-indicator">
       <span>Scroll</span>
@@ -300,47 +300,55 @@
       <div class="section-header">
         <span class="section-tag animate-on-scroll">The Vibe</span>
         <h2 class="section-title animate-on-scroll">Morning Vibes &amp; Fresh Bakes</h2>
-        <p class="section-desc animate-on-scroll">Follow us <strong>@sunrisecafeatx</strong> on Instagram for daily specials, behind-the-scenes baking &amp; more.</p>
+        <p class="section-desc animate-on-scroll">Follow us <a href = "https://www.instagram.com/sunrisecafeatx/" target="_blank" class="instagram-link"><strong>@sunrisecafeatx</strong></a> on Instagram for daily specials, behind-the-scenes baking &amp; more.</p>
       </div>
       <div class="gallery-grid animate-on-scroll">
         <div class="gallery-item gallery-large">
-          <img src = images_hirewheel/fresh-crossaints-and-pastries.jpg alt="Photo of Sunrise Cafe display case with fresh croissants and pastries" />
+          <img src = images_hirewheel/croissants.jpg alt="Photo of fresh croissants" />
           <div class ="gallery-placeholder">
           <p>Fresh Croissants &amp; Pastries</p>
           </div>
         </div>
-        <div class="gallery-item">
-          <div class="gallery-placeholder" style="background: linear-gradient(135deg, #2C3E50, #5D6D7E);">
-            <span>&#9749;</span>
+        <div class="gallery-item animate-on-scroll">
+          <div class = "gallery-item gallery-large">
+            <img src = "images_hirewheel/cold-brew.jpg" alt="Photo of a cold brew with a swirl of milk on top" />
+            <div class ="gallery-placeholder">
             <p>Latte Art &amp; Craft Coffee</p>
+            </div>
           </div>
         </div>
-        <div class="gallery-item">
-          <div class="gallery-placeholder" style="background: linear-gradient(135deg, #F4D03F, #E8913A);">
-            <span>&#129361;</span>
+        <div class="gallery-item animate-on-scroll">
+          <div class = "gallery-item gallery-large">
+            <img src = "images_hirewheel/avocado-toast.jpg" alt="Photo of a cold brew with a swirl of milk on top" />
+            <div class ="gallery-placeholder">
             <p>Avocado Toast Plated</p>
+            </div>
           </div>
         </div>
-        <div class="gallery-item">
-          <div class="gallery-placeholder" style="background: linear-gradient(135deg, #27AE60, #2ECC71);">
-            <span>&#127793;</span>
+        <div class="gallery-item animate-on-scroll">
+          <div class = "gallery-item gallery-large">
+            <img src = "images_hirewheel/local_farm_ingredients.jpg" alt="Photo of our local farm ingredients" />
+            <div class ="gallery-placeholder">
             <p>Local Farm Ingredients</p>
+            </div>
           </div>
         </div>
-        <div class="gallery-item">
-          <div class="gallery-placeholder" style="background: linear-gradient(135deg, #8E44AD, #BB8FCE);">
-            <span>&#129374;</span>
-            <p>Blueberry Pancake Stack</p>
+        <div class="gallery-item animate-on-scroll">
+          <div class = "gallery-item gallery-large">
+            <img src = "images_hirewheel/blueberry-pancakes.jpg" alt="Photo of our blueberry pancakes" />
+            <div class ="gallery-placeholder">
+            <p>Bluberry Pancake Stack</p>
+            </div>
           </div>
         </div>
-        <div class="gallery-item">
-          <div class="gallery-placeholder" style="background: linear-gradient(135deg, #E74C3C, #F39C12);">
-            <span>&#127860;</span>
+        <div class="gallery-item animate-on-scroll">
+          <div class = "gallery-item gallery-large">
+            <img src = "images_hirewheel/cafe-interior-warm.jpg" alt="Photo of our warm cafe interior" />
+            <div class ="gallery-placeholder">
             <p>Sunny Cafe Interior</p>
+            </div>
           </div>
         </div>
-      </div>
-    </div>
   </section>
 
   <!-- ===================== TESTIMONIALS ===================== -->
@@ -454,13 +462,11 @@
         </div>
         <div class="find-us-map animate-on-scroll">
           <div class="map-container">
-            <div class="map-placeholder">
-              <div class="placeholder-icon">&#128506;</div>
-              <p>Google Maps Embed<br /><small>2847 S Lamar Blvd, Austin, TX 78704</small></p>
+            <div class="map">
+            <iframe src ="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3446.776293204961!2d-97.78455262381996!3d30.24345530911318!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8644b4d39a4798ef%3A0x386bd83af4aa2539!2s2847%20S%20Lamar%20Blvd%2C%20Austin%2C%20TX%2078704!5e0!3m2!1sen!2sus!4v1772085095828!5m2!1sen!2sus" width="100%" height="300" style="border:0;" allowfullscreen="lazy" loading="lazy" ferrerpolicy="no-referrer-when-downgrade"></iframe>
             </div>
           </div>
         </div>
-      </div>
     </div>
   </section>
 
@@ -470,12 +476,22 @@
       <div class="newsletter-inner animate-on-scroll">
         <h2>Stay in the Loop</h2>
         <p>Weekly specials, seasonal menu drops, and bakery pre-orders &mdash; straight to your inbox.</p>
-        <form class="newsletter-form" id="newsletterForm">
-          <input type="email" placeholder="Your email address" required aria-label="Email address" />
-          <button type="submit" class="btn btn-primary">Subscribe</button>
+        <form 
+          class="newsletter-form" 
+          id="newsletterForm" 
+          action = "https://formspree.io/f/xwvnyopy" 
+          method="POST">
+            <input 
+            type="email" 
+            name = "email"
+            placeholder="Your email address" 
+            required 
+            aria-label="Email address" />
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+          <input type ="hidden" name="_redirect" value="https://formspree.io/f/xwvnyopy" />
         </form>
         <div class="newsletter-links">
-          <a href="#" class="btn btn-outline" target="_blank" rel="noopener">Order on Square Online</a>
+          <a href="https://squareup.com/us/en/payments/virtual-terminal?device=c&gad_campaignid=145376377&gad_source=1&gbraid=0AAAAADuhHxqPhnmExhKkjy5zM9SX5F4hO&gclid=CjwKCAiA2PrMBhA4EiwAwpHyC2FijrtfcYierM2wHe9fGaRGmK_KT10fVnsEV3Uv7dlN5SaGww9mvxoCXSsQAvD_BwE&gclsrc=aw.ds&kw=square+payment+services&kwid=52445737297&matchtype=b&pcrid=676202502705&pdv=c&pkw=square+payment+services&pmt=b&pub=GOOGLE" class="btn btn-outline" target="_blank" rel="noopener">Order on Square Online</a>
         </div>
       </div>
     </div>
@@ -519,7 +535,7 @@
         <div class="footer-links-col">
           <h4>Order Online</h4>
           <ul>
-            <li><a href="#" target="_blank" rel="noopener">Square Online</a></li>
+            <li><a href="https://squareup.com/us/en/payments/virtual-terminal?device=c&gad_campaignid=145376377&gad_source=1&gbraid=0AAAAADuhHxqPhnmExhKkjy5zM9SX5F4hO&gclid=CjwKCAiA2PrMBhA4EiwAwpHyC2FijrtfcYierM2wHe9fGaRGmK_KT10fVnsEV3Uv7dlN5SaGww9mvxoCXSsQAvD_BwE&gclsrc=aw.ds&kw=square+payment+services&kwid=52445737297&matchtype=b&pcrid=676202502705&pdv=c&pkw=square+payment+services&pmt=b&pub=GOOGLE" target="_blank" rel="noopener">Square Online</a></li>
           </ul>
           <h4 style="margin-top: 1.5rem;">Contact</h4>
           <ul>

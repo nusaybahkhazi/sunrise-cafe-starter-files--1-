@@ -54,8 +54,28 @@ document.addEventListener('DOMContentLoaded', () => {
       if (targetId === '#') return;
 
       const targetEl = document.querySelector(targetId);
-      if (targetEl) {
-        e.preventDefault();
+      if (targetEl) {  // ==================== NEWSLETTER FORM ====================
+  const newsletterForm = document.getElementById('newsletterForm');
+  if (newsletterForm) {
+    newsletterForm.addEventListener('submit', (e) => {
+      const input = newsletterForm.querySelector('input[type="email"]');
+      const btn = newsletterForm.querySelector('button');
+      const email = input.value.trim();
+
+      if (email) {
+        btn.textContent = 'Subscribed!';
+        btn.style.background = 'linear-gradient(135deg, #6aab73, #3d8b4f)';
+        input.value = '';
+        input.placeholder = 'Thanks! Check your inbox.';
+
+        setTimeout(() => {
+          btn.textContent = 'Subscribe';
+          btn.style.background = '';
+          input.placeholder = 'Your email address';
+        }, 3000);
+      }
+    });
+  }
         const top = targetEl.getBoundingClientRect().top + window.scrollY - SCROLL_OFFSET;
         window.scrollTo({ top, behavior: 'smooth' });
       }
@@ -149,16 +169,11 @@ document.addEventListener('DOMContentLoaded', () => {
   const newsletterForm = document.getElementById('newsletterForm');
   if (newsletterForm) {
     newsletterForm.addEventListener('submit', (e) => {
-      e.preventDefault();
       const input = newsletterForm.querySelector('input[type="email"]');
       const btn = newsletterForm.querySelector('button');
       const email = input.value.trim();
 
       if (email) {
-        // Formspree placeholder — swap the action URL to connect:
-        // newsletterForm.action = 'https://formspree.io/f/YOUR_FORM_ID';
-        // newsletterForm.submit();
-
         btn.textContent = 'Subscribed!';
         btn.style.background = 'linear-gradient(135deg, #6aab73, #3d8b4f)';
         input.value = '';
