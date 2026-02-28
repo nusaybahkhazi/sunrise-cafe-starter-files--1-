@@ -1,11 +1,16 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sunrise Cafe &amp; Bakery | Brunch &amp; Fresh Pastries | Austin, TX</title>
   <meta name="description" content="Sunrise Cafe &amp; Bakery — Austin's favorite brunch spot on South Lamar. Fresh-baked pastries, locally sourced brunch, craft coffee &amp; more. Open daily." />
+  <meta property="og:description" content="Fresh brunch, artisan pastries, and specialty coffee in Austin, TX."/>
+  <meta property="og:image" content="images_hirewheel/cafe_pic.webp"/>
+  <meta property="og:type" content="website">
   <link rel="stylesheet" href="styles.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preload" as="image" href="images_hirewheel/cafe_pic.webp" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet" />
 </head>
@@ -44,8 +49,13 @@
         From-scratch pastries, locally sourced brunch, and craft coffee &mdash;
         served with warmth on South Lamar since day one.
       </p>
-        <div class="hero-image-placeholder animate-on-scroll">
-          <img src = "images_hirewheel/cafe_pic.jpg" alt="Photo of Sunrise Cafe interior with pastries and coffee on display" />
+        <div class="hero-image-placeholder">
+          <img
+             src = "images_hirewheel/cafe_pic.webp"
+             alt="Photo of Sunrise Cafe interior with pastries and coffee on display"
+             width = "1200"
+             height = "800"
+             fetchpriority="high"/>
         </div>
       <div class="hero-actions animate-on-scroll">
         <a href="#menu" class="btn btn-primary">View Our Menu</a>
@@ -307,12 +317,14 @@
         <div class="gallery-item gallery-large">
           <img src = images_hirewheel/croissants.jpg alt="Photo of fresh croissants" />
           <div class ="gallery-placeholder">
-          <p>Fresh Croissants &amp; Pastries</p>
+          <p>Fresh Croissants</p>
           </div>
         </div>
         <div class="gallery-item animate-on-scroll">
           <div class = "gallery-item gallery-large">
-            <img src = "images_hirewheel/cold-brew.jpg" alt="Photo of a cold brew with a swirl of milk on top" />
+            <img
+               src = "images_hirewheel/cold-brew.jpg" alt="Photo of a cold brew with a swirl of milk on top"
+               loading = "lazy"/>
             <div class ="gallery-placeholder">
             <p>Latte Art &amp; Craft Coffee</p>
             </div>
@@ -320,7 +332,9 @@
         </div>
         <div class="gallery-item animate-on-scroll">
           <div class = "gallery-item gallery-large">
-            <img src = "images_hirewheel/avocado-toast.jpg" alt="Photo of a cold brew with a swirl of milk on top" />
+            <img src =
+              "images_hirewheel/avocado-toast.jpg" alt="Photo of a cold brew with a swirl of milk on top"
+               loading = "lazy"/>
             <div class ="gallery-placeholder">
             <p>Avocado Toast Plated</p>
             </div>
@@ -328,7 +342,9 @@
         </div>
         <div class="gallery-item animate-on-scroll">
           <div class = "gallery-item gallery-large">
-            <img src = "images_hirewheel/local_farm_ingredients.jpg" alt="Photo of our local farm ingredients" />
+            <img src =
+             "images_hirewheel/local_farm_ingredients.jpg" alt="Photo of our local farm ingredients"
+              loading = "lazy"/>
             <div class ="gallery-placeholder">
             <p>Local Farm Ingredients</p>
             </div>
@@ -336,7 +352,9 @@
         </div>
         <div class="gallery-item animate-on-scroll">
           <div class = "gallery-item gallery-large">
-            <img src = "images_hirewheel/blueberry-pancakes.jpg" alt="Photo of our blueberry pancakes" />
+            <img
+               src = "images_hirewheel/blueberry-stack.jpg" alt="Photo of our blueberry pancakes"
+               loading = "lazy"/>
             <div class ="gallery-placeholder">
             <p>Bluberry Pancake Stack</p>
             </div>
@@ -344,7 +362,9 @@
         </div>
         <div class="gallery-item animate-on-scroll">
           <div class = "gallery-item gallery-large">
-            <img src = "images_hirewheel/cafe-interior-warm.jpg" alt="Photo of our warm cafe interior" />
+            <img
+               src = "images_hirewheel/cafe-interior-warm.jpg" alt="Photo of our warm cafe interior"
+               loading = "lazy"/>
             <div class ="gallery-placeholder">
             <p>Sunny Cafe Interior</p>
             </div>
@@ -551,6 +571,6 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js" defer></script>
 </body>
 </html>
