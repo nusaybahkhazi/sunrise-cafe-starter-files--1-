@@ -1,14 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <link
+    rel = "preload"
+    as = "image"
+    href = "images_hirewheel/cafe_pic.webp"
+    fetchpriority="high"/>
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sunrise Cafe &amp; Bakery | Brunch &amp; Fresh Pastries | Austin, TX</title>
   <meta name="description" content="Sunrise Cafe &amp; Bakery — Austin's favorite brunch spot on South Lamar. Fresh-baked pastries, locally sourced brunch, craft coffee &amp; more. Open daily." />
   <meta property="og:description" content="Fresh brunch, artisan pastries, and specialty coffee in Austin, TX."/>
-  <meta property="og:image" content="images_hirewheel/cafe_pic.webp"/>
+  <meta property="og:image" content="https://gleeful-starship-d3c341.netlify.app/images/hero.jpg"/>
   <meta property="og:type" content="website">
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="preload" href="styles.css" as = "style" onload ="this.rel = 'stylesheet'"/>
+  <noscript><link rel="stylesheet" href="styles.css"></noscript>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preload" as="image" href="images_hirewheel/cafe_pic.webp" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -52,12 +59,17 @@
         <div class="hero-image-placeholder">
           <img
              src = "images_hirewheel/cafe_pic.webp"
+              srcset ="
+                images_hirewheel/cafe_pic.webp 800w,
+                images_hirewheel/cafe_pic_medium.jpg 1200h,
+              sizes = "(max-width: 768px) 100vw, 1280px"
              alt="Photo of Sunrise Cafe interior with pastries and coffee on display"
              width = "1200"
              height = "800"
+             loading ="eager"
              fetchpriority="high"/>
         </div>
-      <div class="hero-actions animate-on-scroll">
+      <div class="hero-actions">
         <a href="#menu" class="btn btn-primary">View Our Menu</a>
         <a href="#hours-location" class="btn btn-outline">Plan Your Visit</a>
       </div>
